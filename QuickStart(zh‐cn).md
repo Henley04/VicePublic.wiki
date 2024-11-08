@@ -21,5 +21,5 @@ Welcome to the VicePublic wiki!
 7.IP - 你的公网IP，在QQ开放平台加入IP白名单，不然用不了
 ***
 
-8.确认 - 确定之后启动服务器端，Ui无响应。
+8.确认 - 确定之后启动服务器端(public.exe)，不存在文件或配置文件会出现问题。
 ***
